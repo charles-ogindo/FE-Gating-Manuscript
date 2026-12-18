@@ -118,5 +118,127 @@
         "verdict": 41.5
       }
     }
+  ],
+  "core_contacts": [
+    {
+      "chain": "A",
+      "resseq": 24,
+      "resname": "ARG",
+      "author_label": "ARG24",
+      "author_chain": "A",
+      "author_resid": 24
+    },
+    {
+      "chain": "A",
+      "resseq": 46,
+      "resname": "TYR",
+      "author_label": "TYR46",
+      "author_chain": "A",
+      "author_resid": 46
+    },
+    {
+      "chain": "A",
+      "resseq": 49,
+      "resname": "VAL",
+      "author_label": "VAL49",
+      "author_chain": "A",
+      "author_resid": 49
+    },
+    {
+      "chain": "A",
+      "resseq": 120,
+      "resname": "LYS",
+      "author_label": "LYS120",
+      "author_chain": "A",
+      "author_resid": 120
+    },
+    {
+      "chain": "A",
+      "resseq": 181,
+      "resname": "ASP",
+      "author_label": "ASP181",
+      "author_chain": "A",
+      "author_resid": 181
+    },
+    {
+      "chain": "A",
+      "resseq": 182,
+      "resname": "PHE",
+      "author_label": "PHE182",
+      "author_chain": "A",
+      "author_resid": 182
+    },
+    {
+      "chain": "A",
+      "resseq": 215,
+      "resname": "CYS",
+      "author_label": "CYS215",
+      "author_chain": "A",
+      "author_resid": 215
+    },
+    {
+      "chain": "A",
+      "resseq": 216,
+      "resname": "SER",
+      "author_label": "SER216",
+      "author_chain": "A",
+      "author_resid": 216
+    },
+    {
+      "chain": "A",
+      "resseq": 217,
+      "resname": "ALA",
+      "author_label": "ALA217",
+      "author_chain": "A",
+      "author_resid": 217
+    },
+    {
+      "chain": "A",
+      "resseq": 219,
+      "resname": "ILE",
+      "author_label": "ILE219",
+      "author_chain": "A",
+      "author_resid": 219
+    },
+    {
+      "chain": "A",
+      "resseq": 220,
+      "resname": "GLY",
+      "author_label": "GLY220",
+      "author_chain": "A",
+      "author_resid": 220
+    },
+    {
+      "chain": "A",
+      "resseq": 221,
+      "resname": "ARG",
+      "author_label": "ARG221",
+      "author_chain": "A",
+      "author_resid": 221
+    },
+    {
+      "chain": "A",
+      "resseq": 259,
+      "resname": "GLY",
+      "author_label": "GLY259",
+      "author_chain": "A",
+      "author_resid": 259
+    },
+    {
+      "chain": "A",
+      "resseq": 262,
+      "resname": "GLN",
+      "author_label": "GLN262",
+      "author_chain": "A",
+      "author_resid": 262
+    },
+    {
+      "chain": "A",
+      "resseq": 266,
+      "resname": "GLN",
+      "author_label": "GLN266",
+      "author_chain": "A",
+      "author_resid": 266
+    }
   ]
 }

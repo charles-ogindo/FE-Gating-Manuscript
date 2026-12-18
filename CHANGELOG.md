@@ -2,6 +2,14 @@
 
 Notable changes to this reviewer and reproduction repository.
 
+## 2026-12-17 — Decoy and ligand-specific core records added
+
+The screening records were regenerated under the current gate; a verdict is
+qualified or declined. The decoy poses with their core retention and the
+ligand-specific cores for the five rescued runs were added under `data/benchmark/`.
+The reference cores carry their residue lists in `core_contacts`; hold frequencies are not stored for these receptors.
+The beta-tubulin reference core is included as its residue list.
+
 ## 2026-12-17 — Repository aligned with the submitted manuscript
 
 The repository now holds only the material that supports the manuscript

@@ -118,5 +118,103 @@
         "verdict": 19.6
       }
     }
+  ],
+  "core_contacts": [
+    {
+      "chain": "A",
+      "resseq": 16,
+      "resname": "LEU",
+      "author_label": "LEU377",
+      "author_chain": "A",
+      "author_resid": 377
+    },
+    {
+      "chain": "A",
+      "resseq": 24,
+      "resname": "VAL",
+      "author_label": "VAL385",
+      "author_chain": "A",
+      "author_resid": 385
+    },
+    {
+      "chain": "A",
+      "resseq": 39,
+      "resname": "ALA",
+      "author_label": "ALA400",
+      "author_chain": "A",
+      "author_resid": 400
+    },
+    {
+      "chain": "A",
+      "resseq": 88,
+      "resname": "GLU",
+      "author_label": "GLU449",
+      "author_chain": "A",
+      "author_resid": 449
+    },
+    {
+      "chain": "A",
+      "resseq": 89,
+      "resname": "MET",
+      "author_label": "MET450",
+      "author_chain": "A",
+      "author_resid": 450
+    },
+    {
+      "chain": "A",
+      "resseq": 90,
+      "resname": "ALA",
+      "author_label": "ALA451",
+      "author_chain": "A",
+      "author_resid": 451
+    },
+    {
+      "chain": "A",
+      "resseq": 91,
+      "resname": "GLU",
+      "author_label": "GLU452",
+      "author_chain": "A",
+      "author_resid": 452
+    },
+    {
+      "chain": "A",
+      "resseq": 92,
+      "resname": "LEU",
+      "author_label": "LEU453",
+      "author_chain": "A",
+      "author_resid": 453
+    },
+    {
+      "chain": "A",
+      "resseq": 93,
+      "resname": "GLY",
+      "author_label": "GLY454",
+      "author_chain": "A",
+      "author_resid": 454
+    },
+    {
+      "chain": "A",
+      "resseq": 94,
+      "resname": "PRO",
+      "author_label": "PRO455",
+      "author_chain": "A",
+      "author_resid": 455
+    },
+    {
+      "chain": "A",
+      "resseq": 97,
+      "resname": "LYS",
+      "author_label": "LYS458",
+      "author_chain": "A",
+      "author_resid": 458
+    },
+    {
+      "chain": "A",
+      "resseq": 140,
+      "resname": "LEU",
+      "author_label": "LEU501",
+      "author_chain": "A",
+      "author_resid": 501
+    }
   ]
 }

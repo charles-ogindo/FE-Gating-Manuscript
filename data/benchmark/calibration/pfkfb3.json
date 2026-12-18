@@ -118,5 +118,119 @@
         "verdict": 39.3
       }
     }
+  ],
+  "core_contacts": [
+    {
+      "chain": "A",
+      "resseq": 46,
+      "resname": "ARG",
+      "author_label": "ARG45",
+      "author_chain": "A",
+      "author_resid": 45
+    },
+    {
+      "chain": "A",
+      "resseq": 47,
+      "resname": "GLY",
+      "author_label": "GLY46",
+      "author_chain": "A",
+      "author_resid": 46
+    },
+    {
+      "chain": "A",
+      "resseq": 50,
+      "resname": "TYR",
+      "author_label": "TYR49",
+      "author_chain": "A",
+      "author_resid": 49
+    },
+    {
+      "chain": "A",
+      "resseq": 51,
+      "resname": "ILE",
+      "author_label": "ILE50",
+      "author_chain": "A",
+      "author_resid": 50
+    },
+    {
+      "chain": "A",
+      "resseq": 153,
+      "resname": "SER",
+      "author_label": "SER152",
+      "author_chain": "A",
+      "author_resid": 152
+    },
+    {
+      "chain": "A",
+      "resseq": 155,
+      "resname": "CYS",
+      "author_label": "CYS154",
+      "author_chain": "A",
+      "author_resid": 154
+    },
+    {
+      "chain": "A",
+      "resseq": 160,
+      "resname": "VAL",
+      "author_label": "VAL159",
+      "author_chain": "A",
+      "author_resid": 159
+    },
+    {
+      "chain": "A",
+      "resseq": 164,
+      "resname": "ASN",
+      "author_label": "ASN163",
+      "author_chain": "A",
+      "author_resid": 163
+    },
+    {
+      "chain": "A",
+      "resseq": 215,
+      "resname": "VAL",
+      "author_label": "VAL214",
+      "author_chain": "A",
+      "author_resid": 214
+    },
+    {
+      "chain": "A",
+      "resseq": 218,
+      "resname": "VAL",
+      "author_label": "VAL217",
+      "author_chain": "A",
+      "author_resid": 217
+    },
+    {
+      "chain": "A",
+      "resseq": 239,
+      "resname": "LEU",
+      "author_label": "LEU238",
+      "author_chain": "A",
+      "author_resid": 238
+    },
+    {
+      "chain": "A",
+      "resseq": 242,
+      "resname": "ILE",
+      "author_label": "ILE241",
+      "author_chain": "A",
+      "author_resid": 241
+    },
+    {
+      "chain": "A",
+      "resseq": 244,
+      "resname": "VAL",
+      "author_label": "VAL243",
+      "author_chain": "A",
+      "author_resid": 243
+    },
+    {
+      "chain": "A",
+      "resseq": 424,
+      "resname": "ALA",
+      "author_label": "ALA423",
+      "author_chain": "A",
+      "author_resid": 423
+    }
   ]
 }

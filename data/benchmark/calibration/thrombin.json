@@ -118,5 +118,127 @@
         "verdict": 36.5
       }
     }
+  ],
+  "core_contacts": [
+    {
+      "chain": "A",
+      "resseq": 43,
+      "resname": "HIS",
+      "author_label": "HIS57",
+      "author_chain": "H",
+      "author_resid": 57
+    },
+    {
+      "chain": "A",
+      "resseq": 47,
+      "resname": "TYR",
+      "author_label": "TYR60A",
+      "author_chain": "H",
+      "author_resid": "60A"
+    },
+    {
+      "chain": "A",
+      "resseq": 50,
+      "resname": "TRP",
+      "author_label": "TRP60D",
+      "author_chain": "H",
+      "author_resid": "60D"
+    },
+    {
+      "chain": "A",
+      "resseq": 96,
+      "resname": "LEU",
+      "author_label": "LEU99",
+      "author_chain": "H",
+      "author_resid": 99
+    },
+    {
+      "chain": "A",
+      "resseq": 199,
+      "resname": "ASP",
+      "author_label": "ASP189",
+      "author_chain": "H",
+      "author_resid": 189
+    },
+    {
+      "chain": "A",
+      "resseq": 200,
+      "resname": "ALA",
+      "author_label": "ALA190",
+      "author_chain": "H",
+      "author_resid": 190
+    },
+    {
+      "chain": "A",
+      "resseq": 201,
+      "resname": "CYS",
+      "author_label": "CYS191",
+      "author_chain": "H",
+      "author_resid": 191
+    },
+    {
+      "chain": "A",
+      "resseq": 205,
+      "resname": "SER",
+      "author_label": "SER195",
+      "author_chain": "H",
+      "author_resid": 195
+    },
+    {
+      "chain": "A",
+      "resseq": 225,
+      "resname": "VAL",
+      "author_label": "VAL213",
+      "author_chain": "H",
+      "author_resid": 213
+    },
+    {
+      "chain": "A",
+      "resseq": 226,
+      "resname": "SER",
+      "author_label": "SER214",
+      "author_chain": "H",
+      "author_resid": 214
+    },
+    {
+      "chain": "A",
+      "resseq": 227,
+      "resname": "TRP",
+      "author_label": "TRP215",
+      "author_chain": "H",
+      "author_resid": 215
+    },
+    {
+      "chain": "A",
+      "resseq": 228,
+      "resname": "GLY",
+      "author_label": "GLY216",
+      "author_chain": "H",
+      "author_resid": 216
+    },
+    {
+      "chain": "A",
+      "resseq": 230,
+      "resname": "GLY",
+      "author_label": "GLY219",
+      "author_chain": "H",
+      "author_resid": 219
+    },
+    {
+      "chain": "A",
+      "resseq": 231,
+      "resname": "CYS",
+      "author_label": "CYS220",
+      "author_chain": "H",
+      "author_resid": 220
+    },
+    {
+      "chain": "A",
+      "resseq": 238,
+      "resname": "GLY",
+      "author_label": "GLY226",
+      "author_chain": "H",
+      "author_resid": 226
+    }
   ]
 }

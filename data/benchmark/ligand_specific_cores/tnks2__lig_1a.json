@@ -1,0 +1,276 @@
+{
+ "target": "tnks2",
+ "calibration_ligand": "lig_1a",
+ "job_id": "plb-tnks2",
+ "status": "converged",
+ "R": 5,
+ "n_replicates_used": 5,
+ "n_good_runs": 5,
+ "good_keys": [
+  "r1",
+  "r2",
+  "r3",
+  "r4",
+  "r5"
+ ],
+ "core_set_size": 7,
+ "core_hold_frequency_cutoff": 0.7,
+ "core_retention_floor": 0.7,
+ "core_retentions": [
+  0.8857142857142857,
+  0.9197495731360273,
+  0.9754285714285714,
+  0.9681274900398407,
+  0.9631336405529953
+ ],
+ "runs": [
+  {
+   "replicate": 1,
+   "seed": 158295723,
+   "md_job_id": "rescue5-tnks2-lig_1a-r1-158295723",
+   "status": "done",
+   "n_frames": 251
+  },
+  {
+   "replicate": 2,
+   "seed": 1102476523,
+   "md_job_id": "rescue5-tnks2-lig_1a-r2-1102476523",
+   "status": "done",
+   "n_frames": 251
+  },
+  {
+   "replicate": 3,
+   "seed": 1219118169,
+   "md_job_id": "rescue5-tnks2-lig_1a-r3-1219118169",
+   "status": "done",
+   "n_frames": 251
+  },
+  {
+   "replicate": 4,
+   "seed": 119263240,
+   "md_job_id": "rescue5-tnks2-lig_1a-r4-119263240",
+   "status": "done",
+   "n_frames": 251
+  },
+  {
+   "replicate": 5,
+   "seed": 1290669868,
+   "md_job_id": "rescue5-tnks2-lig_1a-r5-1290669868",
+   "status": "done",
+   "n_frames": 251
+  }
+ ],
+ "core_contacts": [
+  {
+   "chain": "A",
+   "resseq": 81,
+   "resname": "HIS",
+   "author_label": "HIS1031",
+   "hold_frequency": 0.9992
+  },
+  {
+   "chain": "A",
+   "resseq": 82,
+   "resname": "GLY",
+   "author_label": "GLY1032",
+   "hold_frequency": 1.0
+  },
+  {
+   "chain": "A",
+   "resseq": 100,
+   "resname": "TYR",
+   "author_label": "TYR1050",
+   "hold_frequency": 0.8928
+  },
+  {
+   "chain": "A",
+   "resseq": 110,
+   "resname": "TYR",
+   "author_label": "TYR1060",
+   "hold_frequency": 0.9949
+  },
+  {
+   "chain": "A",
+   "resseq": 118,
+   "resname": "SER",
+   "author_label": "SER1068",
+   "hold_frequency": 0.9934
+  },
+  {
+   "chain": "A",
+   "resseq": 121,
+   "resname": "TYR",
+   "author_label": "TYR1071",
+   "hold_frequency": 1.0
+  },
+  {
+   "chain": "B",
+   "resseq": 25,
+   "resname": "GLU",
+   "author_label": "GLU975",
+   "hold_frequency": 0.7167
+  }
+ ],
+ "n_landed": 5,
+ "native_pool_size": 12,
+ "per_replicate": [
+  {
+   "key": "r1",
+   "landed": true,
+   "landing_mode": "strict",
+   "t0_frame": 181,
+   "n_frames": 251,
+   "retention_of_own_core": 0.8857142857142857
+  },
+  {
+   "key": "r2",
+   "landed": true,
+   "landing_mode": "strict",
+   "t0_frame": 0,
+   "n_frames": 251,
+   "retention_of_own_core": 0.9197495731360273
+  },
+  {
+   "key": "r3",
+   "landed": true,
+   "landing_mode": "strict",
+   "t0_frame": 1,
+   "n_frames": 251,
+   "retention_of_own_core": 0.9754285714285714
+  },
+  {
+   "key": "r4",
+   "landed": true,
+   "landing_mode": "strict",
+   "t0_frame": 0,
+   "n_frames": 251,
+   "retention_of_own_core": 0.9681274900398407
+  },
+  {
+   "key": "r5",
+   "landed": true,
+   "landing_mode": "strict",
+   "t0_frame": 158,
+   "n_frames": 251,
+   "retention_of_own_core": 0.9631336405529953
+  }
+ ],
+ "judged_run": {
+  "md_job_id": "plb-scr-tnks2-lig_1a",
+  "in_core_derivation": false,
+  "converged_window": [
+   68,
+   251
+  ],
+  "t0_frame": 68,
+  "landed": true,
+  "landing_mode": "strict",
+  "core_retention_new": 0.9508196721311475,
+  "n_window_frames": 183,
+  "window_min": 0.7142857142857143,
+  "window_max": 1.0,
+  "core_retention_published_stage9": 0.618943533697632,
+  "core_retention_vs_published_core_recomputed": 0.618943533697632
+ },
+ "reference_core_file": "jobs/plb-tnks2/calibration/target.json",
+ "reference_core_size": 15,
+ "reference_core_contact_set": [
+  [
+   "A",
+   81,
+   "HIS"
+  ],
+  [
+   "A",
+   82,
+   "GLY"
+  ],
+  [
+   "A",
+   83,
+   "SER"
+  ],
+  [
+   "A",
+   85,
+   "PHE"
+  ],
+  [
+   "A",
+   97,
+   "ARG"
+  ],
+  [
+   "A",
+   98,
+   "HIS"
+  ],
+  [
+   "A",
+   99,
+   "ALA"
+  ],
+  [
+   "A",
+   100,
+   "TYR"
+  ],
+  [
+   "A",
+   110,
+   "TYR"
+  ],
+  [
+   "A",
+   111,
+   "PHE"
+  ],
+  [
+   "A",
+   112,
+   "ALA"
+  ],
+  [
+   "A",
+   117,
+   "LYS"
+  ],
+  [
+   "A",
+   118,
+   "SER"
+  ],
+  [
+   "A",
+   121,
+   "TYR"
+  ],
+  [
+   "B",
+   25,
+   "GLU"
+  ]
+ ],
+ "retention_outcome": "pass",
+ "contacts_gained_vs_reference": [],
+ "contacts_dropped_vs_reference": [
+  "SER1033",
+  "PHE1035",
+  "ARG1047",
+  "HIS1048",
+  "ALA1049",
+  "PHE1061",
+  "ALA1062",
+  "LYS1067"
+ ],
+ "source_job_ids": [
+  "plb-scr-tnks2-lig_1a",
+  "plb-tnks2",
+  "rescue5-tnks2-lig_1a-r1-158295723",
+  "rescue5-tnks2-lig_1a-r2-1102476523",
+  "rescue5-tnks2-lig_1a-r3-1219118169",
+  "rescue5-tnks2-lig_1a-r4-119263240",
+  "rescue5-tnks2-lig_1a-r5-1290669868"
+ ],
+ "source_file": "benchmark/rescue5/cores.jsonl"
+}

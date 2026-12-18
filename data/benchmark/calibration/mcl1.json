@@ -110,5 +110,103 @@
         "verdict": 2.2
       }
     }
+  ],
+  "core_contacts": [
+    {
+      "chain": "A",
+      "resseq": 58,
+      "resname": "ALA",
+      "author_label": "ALA227",
+      "author_chain": "B",
+      "author_resid": 227
+    },
+    {
+      "chain": "A",
+      "resseq": 59,
+      "resname": "PHE",
+      "author_label": "PHE228",
+      "author_chain": "B",
+      "author_resid": 228
+    },
+    {
+      "chain": "A",
+      "resseq": 62,
+      "resname": "MET",
+      "author_label": "MET231",
+      "author_chain": "B",
+      "author_resid": 231
+    },
+    {
+      "chain": "A",
+      "resseq": 77,
+      "resname": "LEU",
+      "author_label": "LEU246",
+      "author_chain": "B",
+      "author_resid": 246
+    },
+    {
+      "chain": "A",
+      "resseq": 81,
+      "resname": "MET",
+      "author_label": "MET250",
+      "author_chain": "B",
+      "author_resid": 250
+    },
+    {
+      "chain": "A",
+      "resseq": 84,
+      "resname": "VAL",
+      "author_label": "VAL253",
+      "author_chain": "B",
+      "author_resid": 253
+    },
+    {
+      "chain": "A",
+      "resseq": 85,
+      "resname": "PHE",
+      "author_label": "PHE254",
+      "author_chain": "B",
+      "author_resid": 254
+    },
+    {
+      "chain": "A",
+      "resseq": 94,
+      "resname": "ARG",
+      "author_label": "ARG263",
+      "author_chain": "B",
+      "author_resid": 263
+    },
+    {
+      "chain": "A",
+      "resseq": 97,
+      "resname": "THR",
+      "author_label": "THR266",
+      "author_chain": "B",
+      "author_resid": 266
+    },
+    {
+      "chain": "A",
+      "resseq": 98,
+      "resname": "LEU",
+      "author_label": "LEU267",
+      "author_chain": "B",
+      "author_resid": 267
+    },
+    {
+      "chain": "A",
+      "resseq": 101,
+      "resname": "PHE",
+      "author_label": "PHE270",
+      "author_chain": "B",
+      "author_resid": 270
+    },
+    {
+      "chain": "A",
+      "resseq": 102,
+      "resname": "GLY",
+      "author_label": "GLY271",
+      "author_chain": "B",
+      "author_resid": 271
+    }
   ]
 }

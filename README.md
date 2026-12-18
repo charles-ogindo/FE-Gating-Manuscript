@@ -70,6 +70,8 @@ backend/tests/          hermetic test suite, synthetic trajectories, no GPU or n
 
 data/benchmark/
   calibration/          per-receptor core-contact sets and retention frequencies
+  decoys/               displaced decoy and control poses gated against the reference core
+  ligand_specific_cores/ cores derived from replicate runs of the ligand itself, for rescued runs
   screening/            one record per screening run: estimated and measured binding
                         free energy, and the qualification verdict
   stage9_threshold_sweep.json  qualification outcomes at retention thresholds 0.60, 0.70, 0.80

@@ -118,5 +118,127 @@
         "verdict": 6.2
       }
     }
+  ],
+  "core_contacts": [
+    {
+      "chain": "A",
+      "resseq": 81,
+      "resname": "HIS",
+      "author_label": "HIS1031",
+      "author_chain": "A",
+      "author_resid": 1031
+    },
+    {
+      "chain": "A",
+      "resseq": 82,
+      "resname": "GLY",
+      "author_label": "GLY1032",
+      "author_chain": "A",
+      "author_resid": 1032
+    },
+    {
+      "chain": "A",
+      "resseq": 83,
+      "resname": "SER",
+      "author_label": "SER1033",
+      "author_chain": "A",
+      "author_resid": 1033
+    },
+    {
+      "chain": "A",
+      "resseq": 85,
+      "resname": "PHE",
+      "author_label": "PHE1035",
+      "author_chain": "A",
+      "author_resid": 1035
+    },
+    {
+      "chain": "A",
+      "resseq": 97,
+      "resname": "ARG",
+      "author_label": "ARG1047",
+      "author_chain": "A",
+      "author_resid": 1047
+    },
+    {
+      "chain": "A",
+      "resseq": 98,
+      "resname": "HIS",
+      "author_label": "HIS1048",
+      "author_chain": "A",
+      "author_resid": 1048
+    },
+    {
+      "chain": "A",
+      "resseq": 99,
+      "resname": "ALA",
+      "author_label": "ALA1049",
+      "author_chain": "A",
+      "author_resid": 1049
+    },
+    {
+      "chain": "A",
+      "resseq": 100,
+      "resname": "TYR",
+      "author_label": "TYR1050",
+      "author_chain": "A",
+      "author_resid": 1050
+    },
+    {
+      "chain": "A",
+      "resseq": 110,
+      "resname": "TYR",
+      "author_label": "TYR1060",
+      "author_chain": "A",
+      "author_resid": 1060
+    },
+    {
+      "chain": "A",
+      "resseq": 111,
+      "resname": "PHE",
+      "author_label": "PHE1061",
+      "author_chain": "A",
+      "author_resid": 1061
+    },
+    {
+      "chain": "A",
+      "resseq": 112,
+      "resname": "ALA",
+      "author_label": "ALA1062",
+      "author_chain": "A",
+      "author_resid": 1062
+    },
+    {
+      "chain": "A",
+      "resseq": 117,
+      "resname": "LYS",
+      "author_label": "LYS1067",
+      "author_chain": "A",
+      "author_resid": 1067
+    },
+    {
+      "chain": "A",
+      "resseq": 118,
+      "resname": "SER",
+      "author_label": "SER1068",
+      "author_chain": "A",
+      "author_resid": 1068
+    },
+    {
+      "chain": "A",
+      "resseq": 121,
+      "resname": "TYR",
+      "author_label": "TYR1071",
+      "author_chain": "A",
+      "author_resid": 1071
+    },
+    {
+      "chain": "B",
+      "resseq": 25,
+      "resname": "GLU",
+      "author_label": "GLU975",
+      "author_chain": "A",
+      "author_resid": 975
+    }
   ]
 }

@@ -15,7 +15,7 @@ collection, comprising 359 compounds and 443 production trajectories.
 | Paper item | File and fields |
 |---|---|
 | Table 1, calibration | `calibration/*.json`: `calibration_ligand`, `core_set_size`, `core_retentions` |
-| Table 2, ranking performance | `screening/*.jsonl`: `dG_pred_kcal`, `dG_exp_kcal`, `core_gated` |
+| Table 2, ranking performance | `screening/*.jsonl`: `dG_pred_kcal`, `dG_exp_kcal`, `verdict` |
 | Table 3 and Figure 2, threshold | `stage9_threshold_sweep.json` |
 | Figure 1, ranking across receptors | `../../figures/figures_pgf.py` |
 | Section 9.4, the two TNKS2 cases | `screening/tnks2.jsonl`: compounds `lig_1a` and `lig_7` |
@@ -25,12 +25,20 @@ collection, comprising 359 compounds and 443 production trajectories.
 
 Each line is one molecular dynamics run with its endpoint estimate.
 
-    core_retention    mean fraction of core contacts held over the converged window
-    landed            whether the pose RMSD settled
-    core_gated        the gate's verdict
-    dG_pred_kcal      the endpoint estimate
-    dG_exp_kcal       the measured affinity
-    n_eff             independent samples in the converged window
+    verdict                  qualified or declined
+    failed_condition         pose_convergence or core_retention for a declined run, else null
+    core_retention           mean fraction of reference-core contacts held over the converged window
+    rescued_by_ligand_core   true when the run was re-judged against a core derived from replicates
+                             of its own ligand
+    core_retention_ligand_specific
+                             present only on a rescued run: retention against that ligand's own core
+    dG_pred_kcal             the endpoint estimate
+    sem_kcal                 its standard error
+    n_eff                    independent samples in the converged window
+    dG_exp_kcal              the measured affinity
+    assay_type               the kind of measurement dG_exp_kcal was derived from
+    target, ligand_id, md_job_id, seed, repo_commit
+                             identity and provenance of the run
 
 ## The threshold sweep
 

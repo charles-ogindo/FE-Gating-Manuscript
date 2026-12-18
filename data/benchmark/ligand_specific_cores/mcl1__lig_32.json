@@ -1,0 +1,258 @@
+{
+ "target": "mcl1",
+ "calibration_ligand": "lig_32",
+ "job_id": "plb-mcl1",
+ "status": "converged",
+ "R": 5,
+ "n_replicates_used": 5,
+ "n_good_runs": 5,
+ "good_keys": [
+  "r1",
+  "r2",
+  "r3",
+  "r4",
+  "r5"
+ ],
+ "core_set_size": 7,
+ "core_hold_frequency_cutoff": 0.7,
+ "core_retention_floor": 0.7,
+ "core_retentions": [
+  0.9547038327526133,
+  0.9442231075697212,
+  0.9339285714285714,
+  0.9265138154027043,
+  0.8888888888888888
+ ],
+ "runs": [
+  {
+   "replicate": 1,
+   "seed": 1489411685,
+   "md_job_id": "rescue5-mcl1-lig_32-r1-1489411685",
+   "status": "done",
+   "n_frames": 251
+  },
+  {
+   "replicate": 2,
+   "seed": 2096022038,
+   "md_job_id": "rescue5-mcl1-lig_32-r2-2096022038",
+   "status": "done",
+   "n_frames": 251
+  },
+  {
+   "replicate": 3,
+   "seed": 1104710029,
+   "md_job_id": "rescue5-mcl1-lig_32-r3-1104710029",
+   "status": "done",
+   "n_frames": 251
+  },
+  {
+   "replicate": 4,
+   "seed": 1192337476,
+   "md_job_id": "rescue5-mcl1-lig_32-r4-1192337476",
+   "status": "done",
+   "n_frames": 251
+  },
+  {
+   "replicate": 5,
+   "seed": 240327046,
+   "md_job_id": "rescue5-mcl1-lig_32-r5-240327046",
+   "status": "done",
+   "n_frames": 251
+  }
+ ],
+ "core_contacts": [
+  {
+   "chain": "A",
+   "resseq": 59,
+   "resname": "PHE",
+   "author_label": "PHE228",
+   "hold_frequency": 0.8218
+  },
+  {
+   "chain": "A",
+   "resseq": 81,
+   "resname": "MET",
+   "author_label": "MET250",
+   "hold_frequency": 0.9935
+  },
+  {
+   "chain": "A",
+   "resseq": 84,
+   "resname": "VAL",
+   "author_label": "VAL253",
+   "hold_frequency": 0.9885
+  },
+  {
+   "chain": "A",
+   "resseq": 94,
+   "resname": "ARG",
+   "author_label": "ARG263",
+   "hold_frequency": 1.0
+  },
+  {
+   "chain": "A",
+   "resseq": 97,
+   "resname": "THR",
+   "author_label": "THR266",
+   "hold_frequency": 0.7193
+  },
+  {
+   "chain": "A",
+   "resseq": 98,
+   "resname": "LEU",
+   "author_label": "LEU267",
+   "hold_frequency": 0.9853
+  },
+  {
+   "chain": "A",
+   "resseq": 101,
+   "resname": "PHE",
+   "author_label": "PHE270",
+   "hold_frequency": 0.9992
+  }
+ ],
+ "n_landed": 5,
+ "native_pool_size": 12,
+ "per_replicate": [
+  {
+   "key": "r1",
+   "landed": true,
+   "landing_mode": "strict",
+   "t0_frame": 169,
+   "n_frames": 251,
+   "retention_of_own_core": 0.9547038327526133
+  },
+  {
+   "key": "r2",
+   "landed": true,
+   "landing_mode": "strict",
+   "t0_frame": 0,
+   "n_frames": 251,
+   "retention_of_own_core": 0.9442231075697212
+  },
+  {
+   "key": "r3",
+   "landed": true,
+   "landing_mode": "strict",
+   "t0_frame": 11,
+   "n_frames": 251,
+   "retention_of_own_core": 0.9339285714285714
+  },
+  {
+   "key": "r4",
+   "landed": true,
+   "landing_mode": "strict",
+   "t0_frame": 8,
+   "n_frames": 251,
+   "retention_of_own_core": 0.9265138154027043
+  },
+  {
+   "key": "r5",
+   "landed": true,
+   "landing_mode": "strict",
+   "t0_frame": 206,
+   "n_frames": 251,
+   "retention_of_own_core": 0.8888888888888888
+  }
+ ],
+ "judged_run": {
+  "md_job_id": "plb-scr-mcl1-lig_32",
+  "in_core_derivation": false,
+  "converged_window": [
+   174,
+   251
+  ],
+  "t0_frame": 174,
+  "landed": true,
+  "landing_mode": "strict",
+  "core_retention_new": 0.8478664192949906,
+  "n_window_frames": 77,
+  "window_min": 0.42857142857142855,
+  "window_max": 1.0,
+  "core_retention_published_stage9": 0.6904761904761905,
+  "core_retention_vs_published_core_recomputed": 0.6904761904761905
+ },
+ "reference_core_file": "jobs/plb-mcl1/calibration/superseded/20261019T195740Z-target.json",
+ "reference_core_size": 12,
+ "reference_core_contact_set": [
+  [
+   "A",
+   58,
+   "ALA"
+  ],
+  [
+   "A",
+   59,
+   "PHE"
+  ],
+  [
+   "A",
+   62,
+   "MET"
+  ],
+  [
+   "A",
+   77,
+   "LEU"
+  ],
+  [
+   "A",
+   81,
+   "MET"
+  ],
+  [
+   "A",
+   84,
+   "VAL"
+  ],
+  [
+   "A",
+   85,
+   "PHE"
+  ],
+  [
+   "A",
+   94,
+   "ARG"
+  ],
+  [
+   "A",
+   97,
+   "THR"
+  ],
+  [
+   "A",
+   98,
+   "LEU"
+  ],
+  [
+   "A",
+   101,
+   "PHE"
+  ],
+  [
+   "A",
+   102,
+   "GLY"
+  ]
+ ],
+ "retention_outcome": "pass",
+ "contacts_gained_vs_reference": [],
+ "contacts_dropped_vs_reference": [
+  "ALA227",
+  "MET231",
+  "LEU246",
+  "PHE254",
+  "GLY271"
+ ],
+ "source_job_ids": [
+  "plb-mcl1",
+  "plb-scr-mcl1-lig_32",
+  "rescue5-mcl1-lig_32-r1-1489411685",
+  "rescue5-mcl1-lig_32-r2-2096022038",
+  "rescue5-mcl1-lig_32-r3-1104710029",
+  "rescue5-mcl1-lig_32-r4-1192337476",
+  "rescue5-mcl1-lig_32-r5-240327046"
+ ],
+ "source_file": "benchmark/rescue5/cores.jsonl"
+}

@@ -1,0 +1,154 @@
+{
+  "target": "tubulin_paclitaxel",
+  "calibration_ligand": "lig_000000",
+  "job_id": "4a37bb0c-7655-411e-a238-1ff5b7bab910",
+  "status": "derived",
+  "R": 8,
+  "n_good_runs": 6,
+  "core_set_size": 13,
+  "core_hold_frequency_cutoff": 0.7,
+  "core_retention_floor": 0.7,
+  "landing_tolerance_frac": 0.9,
+  "landing_wander_tolerant": true,
+  "landing_tail_tolerance_frac": 0.0,
+  "runs": [
+    {
+      "replicate": 1,
+      "md_job_id": "6d53c1af-e0f9-4bab-a065-1a7ab62fb7b9"
+    },
+    {
+      "replicate": 2,
+      "md_job_id": "127ee13d-b945-4520-a2a2-d778073c780d"
+    },
+    {
+      "replicate": 3,
+      "md_job_id": "dbd62fa3-3f64-4895-abd1-f1ca86feba74"
+    },
+    {
+      "replicate": 4,
+      "md_job_id": "c2380fc0-6e6d-4284-93ad-de8436a13b60"
+    },
+    {
+      "replicate": 5,
+      "md_job_id": "deaec49f-eade-47e9-9c1e-63e8f44baf8c"
+    },
+    {
+      "replicate": 6,
+      "md_job_id": "fad90b00-0d00-4c85-a23c-c3058eb39bee"
+    },
+    {
+      "replicate": 7,
+      "md_job_id": "65741d10-bf85-4fb4-8e9b-67b6bd92b119"
+    },
+    {
+      "replicate": 8,
+      "md_job_id": "e45b2dd3-678f-4c00-b829-6e77dd727750"
+    }
+  ],
+  "core_contacts": [
+    {
+      "chain": "B",
+      "resseq": 22,
+      "resname": "VAL",
+      "author_label": "VAL23",
+      "author_chain": "B",
+      "author_resid": 23
+    },
+    {
+      "chain": "B",
+      "resseq": 25,
+      "resname": "ASP",
+      "author_label": "ASP26",
+      "author_chain": "B",
+      "author_resid": 26
+    },
+    {
+      "chain": "B",
+      "resseq": 214,
+      "resname": "LEU",
+      "author_label": "LEU217",
+      "author_chain": "B",
+      "author_resid": 217
+    },
+    {
+      "chain": "B",
+      "resseq": 226,
+      "resname": "HIS",
+      "author_label": "HIS229",
+      "author_chain": "B",
+      "author_resid": 229
+    },
+    {
+      "chain": "B",
+      "resseq": 230,
+      "resname": "ALA",
+      "author_label": "ALA233",
+      "author_chain": "B",
+      "author_resid": 233
+    },
+    {
+      "chain": "B",
+      "resseq": 269,
+      "resname": "PHE",
+      "author_label": "PHE272",
+      "author_chain": "B",
+      "author_resid": 272
+    },
+    {
+      "chain": "B",
+      "resseq": 271,
+      "resname": "PRO",
+      "author_label": "PRO274",
+      "author_chain": "B",
+      "author_resid": 274
+    },
+    {
+      "chain": "B",
+      "resseq": 272,
+      "resname": "LEU",
+      "author_label": "LEU275",
+      "author_chain": "B",
+      "author_resid": 275
+    },
+    {
+      "chain": "B",
+      "resseq": 273,
+      "resname": "THR",
+      "author_label": "THR276",
+      "author_chain": "B",
+      "author_resid": 276
+    },
+    {
+      "chain": "B",
+      "resseq": 275,
+      "resname": "ARG",
+      "author_label": "ARG278",
+      "author_chain": "B",
+      "author_resid": 278
+    },
+    {
+      "chain": "B",
+      "resseq": 279,
+      "resname": "GLN",
+      "author_label": "GLN282",
+      "author_chain": "B",
+      "author_resid": 282
+    },
+    {
+      "chain": "B",
+      "resseq": 357,
+      "resname": "PRO",
+      "author_label": "PRO360",
+      "author_chain": "B",
+      "author_resid": 360
+    },
+    {
+      "chain": "B",
+      "resseq": 360,
+      "resname": "LEU",
+      "author_label": "LEU371",
+      "author_chain": "B",
+      "author_resid": 371
+    }
+  ]
+}

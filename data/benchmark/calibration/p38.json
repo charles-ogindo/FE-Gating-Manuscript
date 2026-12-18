@@ -118,5 +118,119 @@
         "verdict": 41.5
       }
     }
+  ],
+  "core_contacts": [
+    {
+      "chain": "A",
+      "resseq": 31,
+      "resname": "GLY",
+      "author_label": "GLY33",
+      "author_chain": "A",
+      "author_resid": 33
+    },
+    {
+      "chain": "A",
+      "resseq": 36,
+      "resname": "VAL",
+      "author_label": "VAL38",
+      "author_chain": "A",
+      "author_resid": 38
+    },
+    {
+      "chain": "A",
+      "resseq": 49,
+      "resname": "ALA",
+      "author_label": "ALA51",
+      "author_chain": "A",
+      "author_resid": 51
+    },
+    {
+      "chain": "A",
+      "resseq": 51,
+      "resname": "LYS",
+      "author_label": "LYS53",
+      "author_chain": "A",
+      "author_resid": 53
+    },
+    {
+      "chain": "A",
+      "resseq": 73,
+      "resname": "LEU",
+      "author_label": "LEU75",
+      "author_chain": "A",
+      "author_resid": 75
+    },
+    {
+      "chain": "A",
+      "resseq": 82,
+      "resname": "ILE",
+      "author_label": "ILE84",
+      "author_chain": "A",
+      "author_resid": 84
+    },
+    {
+      "chain": "A",
+      "resseq": 102,
+      "resname": "LEU",
+      "author_label": "LEU104",
+      "author_chain": "A",
+      "author_resid": 104
+    },
+    {
+      "chain": "A",
+      "resseq": 103,
+      "resname": "VAL",
+      "author_label": "VAL105",
+      "author_chain": "A",
+      "author_resid": 105
+    },
+    {
+      "chain": "A",
+      "resseq": 104,
+      "resname": "THR",
+      "author_label": "THR106",
+      "author_chain": "A",
+      "author_resid": 106
+    },
+    {
+      "chain": "A",
+      "resseq": 105,
+      "resname": "HIS",
+      "author_label": "HIS107",
+      "author_chain": "A",
+      "author_resid": 107
+    },
+    {
+      "chain": "A",
+      "resseq": 106,
+      "resname": "LEU",
+      "author_label": "LEU108",
+      "author_chain": "A",
+      "author_resid": 108
+    },
+    {
+      "chain": "A",
+      "resseq": 107,
+      "resname": "MET",
+      "author_label": "MET109",
+      "author_chain": "A",
+      "author_resid": 109
+    },
+    {
+      "chain": "A",
+      "resseq": 108,
+      "resname": "GLY",
+      "author_label": "GLY110",
+      "author_chain": "A",
+      "author_resid": 110
+    },
+    {
+      "chain": "A",
+      "resseq": 109,
+      "resname": "ALA",
+      "author_label": "ALA111",
+      "author_chain": "A",
+      "author_resid": 111
+    }
   ]
 }

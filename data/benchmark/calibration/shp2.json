@@ -118,5 +118,119 @@
         "verdict": 65.3
       }
     }
+  ],
+  "core_contacts": [
+    {
+      "chain": "A",
+      "resseq": 106,
+      "resname": "THR",
+      "author_label": "THR108",
+      "author_chain": "A",
+      "author_resid": 108
+    },
+    {
+      "chain": "A",
+      "resseq": 108,
+      "resname": "GLU",
+      "author_label": "GLU110",
+      "author_chain": "A",
+      "author_resid": 110
+    },
+    {
+      "chain": "A",
+      "resseq": 109,
+      "resname": "ARG",
+      "author_label": "ARG111",
+      "author_chain": "A",
+      "author_resid": 111
+    },
+    {
+      "chain": "A",
+      "resseq": 111,
+      "resname": "PHE",
+      "author_label": "PHE113",
+      "author_chain": "A",
+      "author_resid": 113
+    },
+    {
+      "chain": "A",
+      "resseq": 216,
+      "resname": "THR",
+      "author_label": "THR218",
+      "author_chain": "A",
+      "author_resid": 218
+    },
+    {
+      "chain": "A",
+      "resseq": 217,
+      "resname": "THR",
+      "author_label": "THR219",
+      "author_chain": "A",
+      "author_resid": 219
+    },
+    {
+      "chain": "A",
+      "resseq": 247,
+      "resname": "GLU",
+      "author_label": "GLU249",
+      "author_chain": "A",
+      "author_resid": 249
+    },
+    {
+      "chain": "A",
+      "resseq": 248,
+      "resname": "GLU",
+      "author_label": "GLU250",
+      "author_chain": "A",
+      "author_resid": 250
+    },
+    {
+      "chain": "A",
+      "resseq": 251,
+      "resname": "THR",
+      "author_label": "THR253",
+      "author_chain": "A",
+      "author_resid": 253
+    },
+    {
+      "chain": "A",
+      "resseq": 252,
+      "resname": "LEU",
+      "author_label": "LEU254",
+      "author_chain": "A",
+      "author_resid": 254
+    },
+    {
+      "chain": "A",
+      "resseq": 255,
+      "resname": "GLN",
+      "author_label": "GLN257",
+      "author_chain": "A",
+      "author_resid": 257
+    },
+    {
+      "chain": "A",
+      "resseq": 489,
+      "resname": "PRO",
+      "author_label": "PRO491",
+      "author_chain": "A",
+      "author_resid": 491
+    },
+    {
+      "chain": "A",
+      "resseq": 490,
+      "resname": "LYS",
+      "author_label": "LYS492",
+      "author_chain": "A",
+      "author_resid": 492
+    },
+    {
+      "chain": "A",
+      "resseq": 493,
+      "resname": "GLN",
+      "author_label": "GLN495",
+      "author_chain": "A",
+      "author_resid": 495
+    }
   ]
 }

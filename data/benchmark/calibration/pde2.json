@@ -118,5 +118,103 @@
         "verdict": 57.8
       }
     }
+  ],
+  "core_contacts": [
+    {
+      "chain": "A",
+      "resseq": 73,
+      "resname": "TYR",
+      "author_label": "TYR655",
+      "author_chain": "D",
+      "author_resid": 655
+    },
+    {
+      "chain": "A",
+      "resseq": 74,
+      "resname": "HIS",
+      "author_label": "HIS656",
+      "author_chain": "D",
+      "author_resid": 656
+    },
+    {
+      "chain": "A",
+      "resseq": 186,
+      "resname": "THR",
+      "author_label": "THR768",
+      "author_chain": "D",
+      "author_resid": 768
+    },
+    {
+      "chain": "A",
+      "resseq": 188,
+      "resname": "LEU",
+      "author_label": "LEU770",
+      "author_chain": "D",
+      "author_resid": 770
+    },
+    {
+      "chain": "A",
+      "resseq": 223,
+      "resname": "THR",
+      "author_label": "THR805",
+      "author_chain": "D",
+      "author_resid": 805
+    },
+    {
+      "chain": "A",
+      "resseq": 226,
+      "resname": "ASP",
+      "author_label": "ASP808",
+      "author_chain": "D",
+      "author_resid": 808
+    },
+    {
+      "chain": "A",
+      "resseq": 227,
+      "resname": "LEU",
+      "author_label": "LEU809",
+      "author_chain": "D",
+      "author_resid": 809
+    },
+    {
+      "chain": "A",
+      "resseq": 230,
+      "resname": "GLN",
+      "author_label": "GLN812",
+      "author_chain": "D",
+      "author_resid": 812
+    },
+    {
+      "chain": "A",
+      "resseq": 244,
+      "resname": "ILE",
+      "author_label": "ILE826",
+      "author_chain": "D",
+      "author_resid": 826
+    },
+    {
+      "chain": "A",
+      "resseq": 248,
+      "resname": "PHE",
+      "author_label": "PHE830",
+      "author_chain": "D",
+      "author_resid": 830
+    },
+    {
+      "chain": "A",
+      "resseq": 265,
+      "resname": "MET",
+      "author_label": "MET847",
+      "author_chain": "D",
+      "author_resid": 847
+    },
+    {
+      "chain": "A",
+      "resseq": 280,
+      "resname": "PHE",
+      "author_label": "PHE862",
+      "author_chain": "D",
+      "author_resid": 862
+    }
   ]
 }

@@ -118,5 +118,135 @@
         "verdict": 48.2
       }
     }
+  ],
+  "core_contacts": [
+    {
+      "chain": "A",
+      "resseq": 24,
+      "resname": "ILE",
+      "author_label": "ILE1084",
+      "author_chain": "A",
+      "author_resid": 1084
+    },
+    {
+      "chain": "A",
+      "resseq": 48,
+      "resname": "ALA",
+      "author_label": "ALA1108",
+      "author_chain": "A",
+      "author_resid": 1108
+    },
+    {
+      "chain": "A",
+      "resseq": 80,
+      "resname": "LEU",
+      "author_label": "LEU1140",
+      "author_chain": "A",
+      "author_resid": 1140
+    },
+    {
+      "chain": "A",
+      "resseq": 97,
+      "resname": "LEU",
+      "author_label": "LEU1157",
+      "author_chain": "A",
+      "author_resid": 1157
+    },
+    {
+      "chain": "A",
+      "resseq": 98,
+      "resname": "PRO",
+      "author_label": "PRO1158",
+      "author_chain": "A",
+      "author_resid": 1158
+    },
+    {
+      "chain": "A",
+      "resseq": 99,
+      "resname": "TYR",
+      "author_label": "TYR1159",
+      "author_chain": "A",
+      "author_resid": 1159
+    },
+    {
+      "chain": "A",
+      "resseq": 100,
+      "resname": "MET",
+      "author_label": "MET1160",
+      "author_chain": "A",
+      "author_resid": 1160
+    },
+    {
+      "chain": "A",
+      "resseq": 101,
+      "resname": "LYS",
+      "author_label": "LYS1161",
+      "author_chain": "A",
+      "author_resid": 1161
+    },
+    {
+      "chain": "A",
+      "resseq": 103,
+      "resname": "GLY",
+      "author_label": "GLY1163",
+      "author_chain": "A",
+      "author_resid": 1163
+    },
+    {
+      "chain": "A",
+      "resseq": 104,
+      "resname": "ASP",
+      "author_label": "ASP1164",
+      "author_chain": "A",
+      "author_resid": 1164
+    },
+    {
+      "chain": "A",
+      "resseq": 148,
+      "resname": "ARG",
+      "author_label": "ARG1208",
+      "author_chain": "A",
+      "author_resid": 1208
+    },
+    {
+      "chain": "A",
+      "resseq": 151,
+      "resname": "MET",
+      "author_label": "MET1211",
+      "author_chain": "A",
+      "author_resid": 1211
+    },
+    {
+      "chain": "A",
+      "resseq": 161,
+      "resname": "ALA",
+      "author_label": "ALA1221",
+      "author_chain": "A",
+      "author_resid": 1221
+    },
+    {
+      "chain": "A",
+      "resseq": 162,
+      "resname": "ASP",
+      "author_label": "ASP1222",
+      "author_chain": "A",
+      "author_resid": 1222
+    },
+    {
+      "chain": "A",
+      "resseq": 166,
+      "resname": "ALA",
+      "author_label": "ALA1226",
+      "author_chain": "A",
+      "author_resid": 1226
+    },
+    {
+      "chain": "A",
+      "resseq": 170,
+      "resname": "TYR",
+      "author_label": "TYR1230",
+      "author_chain": "A",
+      "author_resid": 1230
+    }
   ]
 }

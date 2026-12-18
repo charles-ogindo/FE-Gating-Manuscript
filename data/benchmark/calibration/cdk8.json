@@ -118,5 +118,119 @@
         "verdict": 84.3
       }
     }
+  ],
+  "core_contacts": [
+    {
+      "chain": "A",
+      "resseq": 31,
+      "resname": "VAL",
+      "author_label": "VAL27",
+      "author_chain": "A",
+      "author_resid": 27
+    },
+    {
+      "chain": "A",
+      "resseq": 36,
+      "resname": "TYR",
+      "author_label": "TYR32",
+      "author_chain": "A",
+      "author_resid": 32
+    },
+    {
+      "chain": "A",
+      "resseq": 39,
+      "resname": "VAL",
+      "author_label": "VAL35",
+      "author_chain": "A",
+      "author_resid": 35
+    },
+    {
+      "chain": "A",
+      "resseq": 54,
+      "resname": "ALA",
+      "author_label": "ALA50",
+      "author_chain": "A",
+      "author_resid": 50
+    },
+    {
+      "chain": "A",
+      "resseq": 56,
+      "resname": "LYS",
+      "author_label": "LYS52",
+      "author_chain": "A",
+      "author_resid": 52
+    },
+    {
+      "chain": "A",
+      "resseq": 101,
+      "resname": "PHE",
+      "author_label": "PHE97",
+      "author_chain": "A",
+      "author_resid": 97
+    },
+    {
+      "chain": "A",
+      "resseq": 102,
+      "resname": "ASP",
+      "author_label": "ASP98",
+      "author_chain": "A",
+      "author_resid": 98
+    },
+    {
+      "chain": "A",
+      "resseq": 103,
+      "resname": "TYR",
+      "author_label": "TYR99",
+      "author_chain": "A",
+      "author_resid": 99
+    },
+    {
+      "chain": "A",
+      "resseq": 104,
+      "resname": "ALA",
+      "author_label": "ALA100",
+      "author_chain": "A",
+      "author_resid": 100
+    },
+    {
+      "chain": "A",
+      "resseq": 107,
+      "resname": "ASP",
+      "author_label": "ASP103",
+      "author_chain": "A",
+      "author_resid": 103
+    },
+    {
+      "chain": "A",
+      "resseq": 159,
+      "resname": "ALA",
+      "author_label": "ALA155",
+      "author_chain": "A",
+      "author_resid": 155
+    },
+    {
+      "chain": "A",
+      "resseq": 162,
+      "resname": "LEU",
+      "author_label": "LEU158",
+      "author_chain": "A",
+      "author_resid": 158
+    },
+    {
+      "chain": "A",
+      "resseq": 177,
+      "resname": "ASP",
+      "author_label": "ASP173",
+      "author_chain": "A",
+      "author_resid": 173
+    },
+    {
+      "chain": "A",
+      "resseq": 360,
+      "resname": "ARG",
+      "author_label": "ARG356",
+      "author_chain": "A",
+      "author_resid": 356
+    }
   ]
 }

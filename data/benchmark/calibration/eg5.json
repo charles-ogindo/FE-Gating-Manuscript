@@ -118,5 +118,87 @@
         "verdict": 39.7
       }
     }
+  ],
+  "core_contacts": [
+    {
+      "chain": "A",
+      "resseq": 102,
+      "resname": "GLU",
+      "author_label": "GLU116",
+      "author_chain": "A",
+      "author_resid": 116
+    },
+    {
+      "chain": "A",
+      "resseq": 104,
+      "resname": "GLU",
+      "author_label": "GLU118",
+      "author_chain": "A",
+      "author_resid": 118
+    },
+    {
+      "chain": "A",
+      "resseq": 105,
+      "resname": "ARG",
+      "author_label": "ARG119",
+      "author_chain": "A",
+      "author_resid": 119
+    },
+    {
+      "chain": "A",
+      "resseq": 113,
+      "resname": "TRP",
+      "author_label": "TRP127",
+      "author_chain": "A",
+      "author_resid": 127
+    },
+    {
+      "chain": "A",
+      "resseq": 119,
+      "resname": "ALA",
+      "author_label": "ALA133",
+      "author_chain": "A",
+      "author_resid": 133
+    },
+    {
+      "chain": "A",
+      "resseq": 123,
+      "resname": "PRO",
+      "author_label": "PRO137",
+      "author_chain": "A",
+      "author_resid": 137
+    },
+    {
+      "chain": "A",
+      "resseq": 197,
+      "resname": "TYR",
+      "author_label": "TYR211",
+      "author_chain": "A",
+      "author_resid": 211
+    },
+    {
+      "chain": "A",
+      "resseq": 200,
+      "resname": "LEU",
+      "author_label": "LEU214",
+      "author_chain": "A",
+      "author_resid": 214
+    },
+    {
+      "chain": "A",
+      "resseq": 204,
+      "resname": "ALA",
+      "author_label": "ALA218",
+      "author_chain": "A",
+      "author_resid": 218
+    },
+    {
+      "chain": "A",
+      "resseq": 207,
+      "resname": "ARG",
+      "author_label": "ARG221",
+      "author_chain": "A",
+      "author_resid": 221
+    }
   ]
 }
