@@ -52,7 +52,8 @@
       "resname": "VAL",
       "author_label": "VAL23",
       "author_chain": "B",
-      "author_resid": 23
+      "author_resid": 23,
+      "hold_frequency": 0.8363034929447143
     },
     {
       "chain": "B",
@@ -60,7 +61,8 @@
       "resname": "ASP",
       "author_label": "ASP26",
       "author_chain": "B",
-      "author_resid": 26
+      "author_resid": 26,
+      "hold_frequency": 0.9069696969696969
     },
     {
       "chain": "B",
@@ -68,7 +70,8 @@
       "resname": "LEU",
       "author_label": "LEU217",
       "author_chain": "B",
-      "author_resid": 217
+      "author_resid": 217,
+      "hold_frequency": 0.7786219166409775
     },
     {
       "chain": "B",
@@ -76,7 +79,8 @@
       "resname": "HIS",
       "author_label": "HIS229",
       "author_chain": "B",
-      "author_resid": 229
+      "author_resid": 229,
+      "hold_frequency": 0.986773712380451
     },
     {
       "chain": "B",
@@ -84,7 +88,8 @@
       "resname": "ALA",
       "author_label": "ALA233",
       "author_chain": "B",
-      "author_resid": 233
+      "author_resid": 233,
+      "hold_frequency": 0.8461561170129989
     },
     {
       "chain": "B",
@@ -92,7 +97,8 @@
       "resname": "PHE",
       "author_label": "PHE272",
       "author_chain": "B",
-      "author_resid": 272
+      "author_resid": 272,
+      "hold_frequency": 0.9421684389534288
     },
     {
       "chain": "B",
@@ -100,7 +106,8 @@
       "resname": "PRO",
       "author_label": "PRO274",
       "author_chain": "B",
-      "author_resid": 274
+      "author_resid": 274,
+      "hold_frequency": 0.9967320261437909
     },
     {
       "chain": "B",
@@ -108,7 +115,8 @@
       "resname": "LEU",
       "author_label": "LEU275",
       "author_chain": "B",
-      "author_resid": 275
+      "author_resid": 275,
+      "hold_frequency": 0.895296113356284
     },
     {
       "chain": "B",
@@ -116,7 +124,8 @@
       "resname": "THR",
       "author_label": "THR276",
       "author_chain": "B",
-      "author_resid": 276
+      "author_resid": 276,
+      "hold_frequency": 0.98
     },
     {
       "chain": "B",
@@ -124,7 +133,8 @@
       "resname": "ARG",
       "author_label": "ARG278",
       "author_chain": "B",
-      "author_resid": 278
+      "author_resid": 278,
+      "hold_frequency": 0.9109218362339152
     },
     {
       "chain": "B",
@@ -132,7 +142,8 @@
       "resname": "GLN",
       "author_label": "GLN282",
       "author_chain": "B",
-      "author_resid": 282
+      "author_resid": 282,
+      "hold_frequency": 0.8639038285554396
     },
     {
       "chain": "B",
@@ -140,7 +151,8 @@
       "resname": "PRO",
       "author_label": "PRO360",
       "author_chain": "B",
-      "author_resid": 360
+      "author_resid": 360,
+      "hold_frequency": 0.7392945511976836
     },
     {
       "chain": "B",
@@ -148,7 +160,8 @@
       "resname": "LEU",
       "author_label": "LEU371",
       "author_chain": "B",
-      "author_resid": 371
+      "author_resid": 371,
+      "hold_frequency": 0.96
     }
   ]
 }
