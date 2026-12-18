@@ -1,20 +1,24 @@
 # Changelog
 
-All notable changes to this reviewer / reproduction repository are recorded here.
+Notable changes to this reviewer and reproduction repository.
 
-## 2026-06-29 — Repository consolidated and corrected
+## 2026-12-17 — Repository aligned with the submitted manuscript
 
-This repository was reorganized into a single canonical reviewer package and its
-history was rewritten. If you cloned an earlier version, please re-clone or reset
-to the current `main`.
+The repository now holds only the material that supports the manuscript
+"A Formal Gate for Endpoint Free-Energy Estimation".
 
-Changes in this revision:
+- Development logs, per-run diagnostic sweeps and intermediate result tables
+  were removed. They described method states that the manuscript does not use,
+  and a reader comparing them against the manuscript would find figures that
+  do not correspond.
+- The scripts whose only output was one of those tables were removed with
+  them.
+- `README.md` was rewritten. It states the two conditions of the gate, the
+  contact definition, the calibration of the core contacts, the ligand-specific
+  core step for established binders, and the role of the effective sample size.
+- A verdict is recorded as qualified or declined.
 
-- Corrected the gate description to match the manuscript: two structural
-  conditions (core-contact retention; pose convergence) plus a separate
-  sampling-adequacy check (N_eff ≥ 10). The earlier "0.75 Å, mean+3SD"
-  description was superseded.
-- Added the sanitized method source, the Table 4 reproduction artifacts,
-  figures, structures, and notes into one repository.
-- Removed local filesystem paths from `structures/ligand_pose0.pdb` and the
-  `data/` gate tables (coordinate and result data unchanged).
+## 2026-09-28 — Benchmark data added
+
+Fourteen-receptor benchmark records, the retention threshold sweep and the
+figure scripts.
